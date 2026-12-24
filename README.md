@@ -1,11 +1,26 @@
 # Wizards & Warriors III: SRAM Save v1.0
 By RetchERezzed
 
-Native battery-backed progress checkpoint saves for the USA NES game. Original mapper 7 and 256 KiB PRG retained, with NES 2.0 metadata declaring 8 KiB PRG-NVRAM. No ROM, game assets, or save data included.
+Native battery-backed progress checkpoint saves for the USA NES game. Original mapper 7 and 256 KiB PRG retained, with NES 2.0 metadata declaring 8 KiB PRG-NVRAM. The patch ZIP contains no ROM, original game assets, or save data.
 
 ![Save and cold-load demonstration](media/WW3_SRAM_v1.0_Demonstration.gif)
 
 **[Download v1.0 patch ZIP](release/Wizards_and_Warriors_III_SRAM_v1.0.zip)** | [Final release audit](RELEASE_AUDIT.md)
+
+## What players can now do
+
+- Save their adventure during gameplay
+- Save and quit
+- Completely close the emulator
+- Return days later and load their progress
+- Recover their last saved progress after Game Over
+- Retain their gold, inventory, class ranks and other progression
+
+### How SRAM saving works
+
+This is a genuine in-game, persistent battery save system, not an emulator save state. The patched game writes a progression checkpoint to battery-backed SRAM (8 KiB PRG-NVRAM). A compatible emulator persists this memory to its own battery-save file on disk, so no separate save-file menu or manual file creation is required. Mesen and BizHawk were verified with cold launches. After a successful **OK** save, close the game/emulator normally (or flush Save RAM in BizHawk) so the emulator writes the battery file. Keep that file alongside or in the configured save directory for your patched ROM. Open the same patched ROM and press START at the title screen to load your last valid save.
+
+There is one logical save slot, with two journal records for corruption recovery. The save restores progress at the last safe entrance rather than the exact player position or enemy state. To start over, use SELECT + START on the title screen. Unsafe transitions or active trials may refuse a save; wait until stable gameplay and try again. There is no autosave.
 
 ## Screenshots
 
