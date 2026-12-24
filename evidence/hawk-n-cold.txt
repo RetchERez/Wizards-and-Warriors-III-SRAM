@@ -1,0 +1,41 @@
+user root: [local path omitted]
+Game was not in DB. CRC: 0B128424 MD5: 07F2F8F7ED6C65BA9F4B702789934F3B
+------
+BEGIN NES rom analysis:
+Found iNES header:
+pr=256,ch=0,wr=8,vr=8,ba=1,pa=0|1,brd=MAPPER007,sys=
+Found iNES V2 header:
+pr=256,ch=0,wr=8,vr=8,ba=1,pa=0|1,brd=MAPPER0007-02,sys=NES-NTSC
+Since this is iNES we can (somewhat) confidently parse PRG/CHR banks to hash.
+headerless rom hash: SHA1:9A8F4743D36D47E2B58D9B81A7FA0830E26B0277
+headerless rom hash:  MD5:F5DE45B0D0756071F60188834F1C2B3B
+DB: hash MD5:F5DE45B0D0756071F60188834F1C2B3B not in game database.
+DB: hash SHA1:9A8F4743D36D47E2B58D9B81A7FA0830E26B0277 not in game database.
+Could not locate game in bizhawk gamedb
+Could not locate game in nescartdb
+Attempting inference from iNES header
+Failed to load as iNES V2
+Chose board from iNES heuristics:
+pr=256,ch=0,wr=8,vr=8,ba=1,pa=0|1,brd=MAPPER007,sys=
+Final game detection results:
+pr=256,ch=0,wr=8,vr=8,ba=1,pa=0|1,brd=MAPPER007,sys=
+""
+Implemented by: class AxROM
+END NES rom analysis
+------
+Rom is of unknown NES region!
+Using NES system region of NTSC
+BOARD AxROM SAVE_RAM 8192
+DOMAIN RAM 2048
+DOMAIN System Bus 65536
+DOMAIN PPU Bus 16384
+DOMAIN CIRAM (nametables) 2048
+DOMAIN OAM 256
+DOMAIN Battery RAM 8192
+DOMAIN PRG ROM 262144
+DOMAIN VRAM 8192
+DOMAIN WRAM 8192
+P1 Up,P1 Down,P1 Left,P1 Right,P1 Start,P1 Select,P1 B,P1 A,Power,Reset
+SAMPLE frame=1101 gold=00 region=00 status=00
+SAMPLE frame=1109 gold=32 region=19 status=02
+FINAL frame=1500 gold=32 region=19 status=02

@@ -1,0 +1,83 @@
+[
+  {
+    "region": "16",
+    "trial": "68",
+    "exact_178_byte_cold_reload": true,
+    "statue_inventory_empty": true,
+    "handin_flags": "00008000",
+    "reentered_native_guild": true,
+    "reentered_native_trial_without_statue": true
+  },
+  {
+    "region": "17",
+    "trial": "69",
+    "exact_178_byte_cold_reload": true,
+    "statue_inventory_empty": true,
+    "handin_flags": "00004000",
+    "reentered_native_guild": true,
+    "reentered_native_trial_without_statue": false
+  },
+  {
+    "region": "18",
+    "trial": "6A",
+    "exact_178_byte_cold_reload": true,
+    "statue_inventory_empty": true,
+    "handin_flags": "00002000",
+    "reentered_native_guild": false,
+    "reentered_native_trial_without_statue": false
+  },
+  {
+    "region": "3B",
+    "trial": "62",
+    "exact_178_byte_cold_reload": true,
+    "statue_inventory_empty": true,
+    "handin_flags": "00001000",
+    "reentered_native_guild": true,
+    "reentered_native_trial_without_statue": true
+  },
+  {
+    "region": "44",
+    "trial": "65",
+    "exact_178_byte_cold_reload": true,
+    "statue_inventory_empty": true,
+    "handin_flags": "00000200",
+    "reentered_native_guild": true,
+    "reentered_native_trial_without_statue": true
+  },
+  {
+    "region": "3C",
+    "trial": "63",
+    "exact_178_byte_cold_reload": true,
+    "statue_inventory_empty": true,
+    "handin_flags": "0000d800",
+    "reentered_native_guild": true,
+    "reentered_native_trial_without_statue": true
+  },
+  {
+    "region": "3D",
+    "trial": "64",
+    "exact_178_byte_cold_reload": true,
+    "statue_inventory_empty": true,
+    "handin_flags": "0000dc00",
+    "reentered_native_guild": true,
+    "reentered_native_trial_without_statue": true
+  },
+  {
+    "region": "45",
+    "trial": "66",
+    "exact_178_byte_cold_reload": true,
+    "statue_inventory_empty": true,
+    "handin_flags": "0000c300",
+    "reentered_native_guild": true,
+    "reentered_native_trial_without_statue": true
+  },
+  {
+    "region": "46",
+    "trial": "67",
+    "exact_178_byte_cold_reload": true,
+    "statue_inventory_empty": true,
+    "handin_flags": "0000c380",
+    "reentered_native_guild": false,
+    "reentered_native_trial_without_statue": false
+  }
+]

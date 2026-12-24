@@ -1,0 +1,55 @@
+{
+  "build": "CP05N",
+  "version": "1.0",
+  "qualification": "Emulator-qualified checkpoint release; assisted progression and native functional tests",
+  "base_crc32": [
+    "3A3E350F",
+    "4F505449"
+  ],
+  "prg_crc32": "D2562072",
+  "target_crc32": "0B128424",
+  "target_sha256": "801fa32b662e0e6a818df3e767598a9a770800ac0a51ad8d82d26f36963fb1b1",
+  "target_size": 262160,
+  "mapper": 7,
+  "prg_nvram_bytes": 8192,
+  "schema": "C7",
+  "payload_bytes": 178,
+  "native_save_load_cases": 45,
+  "native_input_guard_cases": 77,
+  "interrupted_commit_prefixes": 2532,
+  "native_door_lookup_cases": 256,
+  "native_auxiliary_cases": 12,
+  "load_entrances": 231,
+  "direct_save_entrances": 225,
+  "expected_dialogue_refusals": 6,
+  "direct_committed_record_cold_reload": 225,
+  "guild_statue_handin_commits_previous_build": 9,
+  "guild_statue_handin_exact_cold_reloads_current_build": 9,
+  "guild_native_reentry_exact_record": 6,
+  "guild_reentry_controlled_staging_previous_build": 3,
+  "guild_controlled_native_reward_commit_current_build": 9,
+  "guild_reward_exact_cold_reload_current_build": 9,
+  "ending_qualification": "Assisted native progression through finale, ending narrative, high score and title; exact cold reload of post-defeat record",
+  "emulators": [
+    "Mesen 2.1.1",
+    "legacy Mesen 0.9.9.0",
+    "BizHawk 2.8 NesHawk"
+  ],
+  "physical_hardware_qualified": false,
+  "unassisted_full_playthrough_qualified": false,
+  "patch_only": true,
+  "timing": {
+    "samples": 54,
+    "matching_gameframe_screen_health_keys_rank": 54,
+    "ram_byte_differences": 16,
+    "nonstack_ram_differences": 0,
+    "gameplay_pixel_buffers_identical": [
+      1200,
+      2400
+    ],
+    "vanilla_samples": 54,
+    "vanilla_gameplay_sample_count": 34,
+    "vanilla_gameplay_screen_matches": 34,
+    "vanilla_gameplay_gameframe_matches": 34
+  }
+}

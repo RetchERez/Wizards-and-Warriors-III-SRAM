@@ -1,0 +1,8 @@
+{
+  "door_lookup_inputs": 256,
+  "safe_doors": 231,
+  "unsupported_or_invalid_doors": 25,
+  "native_trial_return_swap_cases": 12,
+  "register_flags_stack_match": true,
+  "status": "PASS"
+}

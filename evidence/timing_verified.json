@@ -1,0 +1,14 @@
+{
+  "samples": 54,
+  "matching_gameframe_screen_health_keys_rank": 54,
+  "ram_byte_differences": 16,
+  "nonstack_ram_differences": 0,
+  "gameplay_pixel_buffers_identical": [
+    1200,
+    2400
+  ],
+  "vanilla_samples": 54,
+  "vanilla_gameplay_sample_count": 34,
+  "vanilla_gameplay_screen_matches": 34,
+  "vanilla_gameplay_gameframe_matches": 34
+}

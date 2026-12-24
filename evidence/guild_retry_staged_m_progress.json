@@ -1,0 +1,29 @@
+[
+  {
+    "region": "17",
+    "trial": "69",
+    "exact_178_byte_cold_reload": true,
+    "statue_inventory_empty": true,
+    "handin_flags": "00004000",
+    "reentered_native_guild": true,
+    "reentered_native_trial_without_statue": true
+  },
+  {
+    "region": "18",
+    "trial": "6A",
+    "exact_178_byte_cold_reload": true,
+    "statue_inventory_empty": true,
+    "handin_flags": "00002000",
+    "reentered_native_guild": true,
+    "reentered_native_trial_without_statue": true
+  },
+  {
+    "region": "46",
+    "trial": "67",
+    "exact_178_byte_cold_reload": true,
+    "statue_inventory_empty": true,
+    "handin_flags": "0000c380",
+    "reentered_native_guild": true,
+    "reentered_native_trial_without_statue": true
+  }
+]

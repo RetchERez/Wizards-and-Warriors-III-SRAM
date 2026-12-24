@@ -1,0 +1,90 @@
+{
+  "gate_partial_reloads": {
+    "0": {
+      "reloaded_and_reached_passage": true,
+      "first_passage_sample": "2525 r=5B prev=3F anchor=DD,5B mode=FF7E status=01 actor=01 flags=0000FF80 rank=FF8080 inv=00000000 x=014A y=0435 hp=80 gate=00,00,00 a2=11",
+      "unsafe_save_refused": true
+    },
+    "8": {
+      "reloaded_and_reached_passage": true,
+      "first_passage_sample": "2340 r=5B prev=3F anchor=DD,5B mode=FF7E status=01 actor=01 flags=0000FF80 rank=FF8080 inv=00000000 x=014A y=0435 hp=80 gate=00,00,00 a2=11"
+    },
+    "9": {
+      "reloaded_and_reached_passage": true,
+      "first_passage_sample": "2165 r=5B prev=3F anchor=DD,5B mode=FF7E status=01 actor=01 flags=0000FF80 rank=FF8080 inv=00000000 x=014A y=0435 hp=80 gate=00,00,00 a2=11"
+    },
+    "10": {
+      "reloaded_and_reached_passage": true,
+      "first_passage_sample": "1990 r=5B prev=3F anchor=DD,5B mode=FF7E status=01 actor=01 flags=0000FF80 rank=FF8080 inv=00000000 x=014A y=0435 hp=80 gate=00,00,00 a2=11"
+    }
+  },
+  "post_gate_checkpoint": {
+    "door": "DD",
+    "region": "5B",
+    "exact": true,
+    "payload_sha256": "6d7916c0a68ed5b82995b8edf0e7c0b4860ae71a8fc55e8b7e407bd9a48fec69",
+    "source_sequence": 3
+  },
+  "native_corridor_saves": 7,
+  "route_transitions": [
+    "REGION 1102 19 prev=00 anchor=01,19",
+    "REGION 1112 5B prev=00 anchor=DD,5B",
+    "SAVE 1250 region=5B anchor=DD,5B",
+    "STAGE 1320 region=5B door=DC slot=15",
+    "REGION 1321 5A prev=5B anchor=DB,5A",
+    "SAVE 1456 region=5A anchor=DB,5A",
+    "STAGE 1530 region=5A door=DA slot=15",
+    "REGION 1531 59 prev=5A anchor=D9,59",
+    "SAVE 1670 region=59 anchor=D9,59",
+    "STAGE 1740 region=59 door=D8 slot=15",
+    "REGION 1741 58 prev=59 anchor=D7,58",
+    "SAVE 1876 region=58 anchor=D7,58",
+    "STAGE 1950 region=58 door=D6 slot=15",
+    "REGION 1951 57 prev=58 anchor=D5,57",
+    "SAVE 2089 region=57 anchor=D5,57",
+    "STAGE 2161 region=57 door=D4 slot=15",
+    "REGION 2162 56 prev=57 anchor=D3,56",
+    "SAVE 2296 region=56 anchor=D3,56",
+    "STAGE 2370 region=56 door=D2 slot=15",
+    "REGION 2371 0E prev=56 anchor=A5,0E",
+    "SAVE 2509 region=0E anchor=A5,0E",
+    "STAGE 2974 region=0E door=A6 slot=13",
+    "REGION 2975 05 prev=0E anchor=9C,05"
+  ],
+  "assisted_boss_and_ending_events": [
+    "REGION 1102 19 prev=00 anchor=01,19",
+    "REGION 1109 0E prev=00 anchor=A5,0E",
+    "SAVE 1244 region=0E anchor=A5,0E",
+    "STAGE 1714 region=0E door=A6 slot=13",
+    "REGION 1715 05 prev=0E anchor=9C,05",
+    "FIGHT 2337",
+    "CONTROLLED_NO_RESPONSE 2337",
+    "CONTROLLED_BOSS_HP_TO_ONE 2418 actor=15",
+    "CONTROLLED_NATIVE_DEFEAT_STATE 2589 actor=15",
+    "PORTAL 3071 slot=9",
+    "PORTAL_SAVE_RESULT 3288 status=1",
+    "CONTROLLED_PORTAL_CONTACT 3392",
+    "REGION 11049 00 prev=00 anchor=9C,05"
+  ],
+  "ending_verified_frames": {
+    "9000": "d71b81de83c9c200a7fec0837185ef6828e46a8275a18e59a9e06b788f31d7a6",
+    "9600": "4be1b51654351f8fb5f2e375763b1d98d14f658263a175041d9d140fd0a5a83a",
+    "10200": "546a7f83ef1d420ca68716917ea905935216a9234273a376739c7b99a198cad2",
+    "10800": "d60b3a368e52e8b7fa6881b9db5835a42796677862e03f481ffb9ab9cca67291",
+    "11400": "42657970c48dd7b78140f5c49350b15149cfd9e7f04d538c8e700e598fbcc0e3"
+  },
+  "post_defeat_record_cold_reload": {
+    "door": "9C",
+    "region": "05",
+    "exact": true,
+    "payload_sha256": "e7ddb239d9d2352d09cff970384d0ea78109da94199db6c0e7210ff9982e4982",
+    "source_sequence": 12,
+    "anchor_exact": true,
+    "actors_at_frame_2000": "09:8A:00 0F:31:20 "
+  },
+  "ending_sequence_reached": true,
+  "ending_narrative_seen": true,
+  "high_score_screen_seen": true,
+  "returned_to_title_seen": true,
+  "assistance": "Inventory and progression seeded, door positions staged, native door transitions executed, response and boss defeat state staged, original death animation, portal, narrative, high score and title sequence executed. Not a legitimate playthrough."
+}
