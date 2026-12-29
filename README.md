@@ -84,3 +84,7 @@ python WW3_CP05/tools/test_axrom_n_hooks.py
 The full emulator harness requires a locally owned ROM, emulator installations, and private seed/checkpoint files; these are not distributed. Verified metrics and scripts are supplied, but raw save files are excluded. Demonstration screenshots are separate from the patch ZIP.
 
 References: https://www.nesdev.org/wiki/INES_Mapper_007 ; https://www.nesdev.org/wiki/NES_2.0 ; https://nescartdb.com/profile/view/1215/wizards-warriors-iii ; https://github.com/TASEmulators/BizHawk ; https://gamefaqs.gamespot.com/nes/587777-wizards-and-warriors-iii-kuros-visions-of-power/faqs/15870 ; https://www.speedrun.com/wizards_and_warriors_iii_kuros_visons_of_power/forums/lkkiw
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
